@@ -1,0 +1,15 @@
+section#ubicacion { padding: 70px 24px; }
+.location-inner {
+  max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
+}
+.map-box {
+  height: 280px; border-radius: 10px;
+  background: repeating-linear-gradient(90deg, #e3d5b7, #e3d5b7 10px, #d8c9ab 10px, #d8c9ab 20px);
+  display: flex; align-items: center; justify-content: center; color: #7a6a52; font-size: 14px;
+}
+.info-list p { margin-bottom: 14px; font-size: 15px; }
+.info-list strong { color: var(--pine); display: block; font-family: var(--font-display); font-size: 15px; margin-bottom: 2px; }
+
+@media (max-width: 820px) {
+  .location-inner { grid-template-columns: 1fr; }
+}
