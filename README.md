@@ -3,6 +3,13 @@
 Landing page de un solo scroll para el concepto "CaféParche", construida en Angular
 con prerendering (build-time), sin servidor Node corriendo (`outputMode: static`).
 
+> **Nota de contexto**: CaféParche es un negocio **conceptual**, no un rediseño de un
+> negocio real existente. Es el primero de una serie de 3 proyectos de práctica para
+> armar un portafolio full-stack (Angular + .NET); este ejercicio se enfoca en
+> maquetar y montar una landing de una sola página de principio a fin (diseño,
+> componentes, SEO básico, prerender y deploy), tomando como inspiración el tipo de
+> landing que le faltaría a un negocio pequeño real.
+
 ## Cómo correrlo local
 
 ```bash
@@ -34,6 +41,14 @@ que se sube al hosting — no hace falta correr ningún servidor.
       las fuentes de Google y gane un poco más de performance.
 - [ ] **Dominio propio** (opcional, ~$12/año) si querés que se vea más serio en el
       portafolio.
+- [ ] **`og:image` y `og:url`**: no se agregaron todavía en `src/index.html` porque no
+      hay ni fotos reales ni dominio final. Cuando tengas ambos, agrega
+      `<meta property="og:image" content="...">` (idealmente 1200×630) y
+      `<meta property="og:url" content="...">` para que el link se vea bien al
+      compartirlo en redes/portafolio.
+- [ ] **Teléfono en el JSON-LD**: el schema `CafeOrCoffeeShop` en `src/index.html` no
+      incluye `"telephone"` a propósito, para no indexar el número de WhatsApp
+      placeholder como si fuera real. Agrégalo ahí una vez pongas el número real.
 
 ## Deploy
 

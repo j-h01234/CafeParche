@@ -4,12 +4,48 @@
   <meta charset="utf-8">
   <title>CaféParche — Ven a parchar, quédate a compartir</title>
   <meta name="description" content="CaféParche: un café de barrio en Medellín para llegar con amigos o familia y quedarte el tiempo que quieras.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="CaféParche — Ven a parchar, quédate a compartir">
+  <meta property="og:description" content="CaféParche: un café de barrio en Medellín para llegar con amigos o familia y quedarte el tiempo que quieras.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CaféParche — Ven a parchar, quédate a compartir">
+  <meta name="twitter:description" content="CaféParche: un café de barrio en Medellín para llegar con amigos o familia y quedarte el tiempo que quieras.">
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bevan&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "CaféParche",
+    "description": "Café de barrio en Medellín para llegar con amigos o familia y quedarte el tiempo que quieras.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Cra. 45 #10-23",
+      "addressLocality": "Medellín",
+      "addressCountry": "CO"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    ],
+    "sameAs": ["https://instagram.com/cafeparche"]
+  }
+  </script>
 </head>
 <body>
   <app-root></app-root>

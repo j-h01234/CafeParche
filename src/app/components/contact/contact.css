@@ -4,4 +4,10 @@
 .contact-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 .contact-buttons a {
   background: var(--paper); color: var(--brick); padding: 14px 26px; border-radius: 6px; font-weight: 700;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.contact-buttons a:hover {
+  background: var(--espresso);
+  color: var(--paper);
+  transform: translateY(-2px);
 }

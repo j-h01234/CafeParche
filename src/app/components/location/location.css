@@ -1,4 +1,9 @@
 section#ubicacion { padding: 70px 24px; }
+.section-head { text-align: center; max-width: 600px; margin: 0 auto 44px; }
+.section-head .eyebrow {
+  font-family: var(--font-accent); font-size: 22px; color: var(--brick); display: block; margin-bottom: 2px;
+}
+.section-head h2 { font-size: 34px; color: var(--pine); }
 .location-inner {
   max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
 }

@@ -7,10 +7,16 @@ section#menu { padding: 70px 24px; }
 
 .menu-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1080px; margin: 0 auto;
+  list-style: none;
 }
 .menu-card {
   background: var(--paper); border-radius: 10px; padding: 20px;
   border: 2px solid var(--espresso); position: relative;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 4px 0 var(--espresso);
 }
 .menu-card .tag {
   position: absolute; top: -12px; left: 16px; background: var(--ochre); color: var(--espresso);

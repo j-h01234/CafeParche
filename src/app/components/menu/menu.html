@@ -3,9 +3,9 @@
     <span class="eyebrow">lo que más piden</span>
     <h2>Del menú</h2>
   </div>
-  <div class="menu-grid">
+  <ul class="menu-grid">
     @for (item of items; track item.name) {
-      <div class="menu-card">
+      <li class="menu-card">
         @if (item.tag) {
           <span class="tag">{{ item.tag }}</span>
         }
@@ -13,7 +13,7 @@
         <h3>{{ item.name }}</h3>
         <p>{{ item.description }}</p>
         <div class="price">{{ item.price }}</div>
-      </div>
+      </li>
     }
-  </div>
+  </ul>
 </section>
