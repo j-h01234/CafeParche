@@ -4,8 +4,8 @@
     <h2>El ambiente</h2>
   </div>
   <ul class="gallery-grid">
-    @for (photo of photos; track photo) {
-      <li>{{ photo }}</li>
+    @for (photo of photos; track photo.src) {
+      <li><img [src]="photo.src" [alt]="photo.alt" loading="lazy"></li>
     }
   </ul>
 </section>

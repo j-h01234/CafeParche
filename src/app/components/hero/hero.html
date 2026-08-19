@@ -13,7 +13,7 @@
       @for (photo of photos; track photo.positionClass) {
         <div class="photo" [class]="photo.positionClass">
           <div class="tape"></div>
-          <div class="img-area">{{ photo.label }}</div>
+          <img class="img-area" [src]="photo.src" [alt]="photo.alt" loading="lazy">
           <div class="cap">{{ photo.caption }}</div>
         </div>
       }

@@ -2,7 +2,8 @@ import { Component } from '@angular/core';
 
 interface CorkPhoto {
   positionClass: string;
-  label: string;
+  src: string;
+  alt: string;
   caption: string;
 }
 
@@ -14,9 +15,29 @@ interface CorkPhoto {
 })
 export class Hero {
   protected readonly photos: CorkPhoto[] = [
-    { positionClass: 'p1', label: 'foto: amigos en mesa', caption: 'sábado en la tarde' },
-    { positionClass: 'p2', label: 'foto: café + torta', caption: 'el combo de siempre' },
-    { positionClass: 'p3', label: 'foto: fachada', caption: 'nuestra puerta' },
-    { positionClass: 'p4', label: 'foto: risas en grupo', caption: 'un parche cualquiera' }
+    {
+      positionClass: 'p1',
+      src: 'images/hero-amigos-mesa.jpg',
+      alt: 'Amigos compartiendo tintos alrededor de una mesa',
+      caption: 'sábado en la tarde'
+    },
+    {
+      positionClass: 'p2',
+      src: 'images/hero-cafe-torta.jpg',
+      alt: 'Café y torta servidos en la mesa',
+      caption: 'el combo de siempre'
+    },
+    {
+      positionClass: 'p3',
+      src: 'images/hero-fachada.jpg',
+      alt: 'Fachada acogedora de un café de barrio, con plantas y mesas afuera',
+      caption: 'nuestra puerta'
+    },
+    {
+      positionClass: 'p4',
+      src: 'images/hero-risas-grupo.jpg',
+      alt: 'Grupo de amigos riendo alrededor de la mesa',
+      caption: 'un parche cualquiera'
+    }
   ];
 }
