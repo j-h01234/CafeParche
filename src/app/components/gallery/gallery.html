@@ -5,7 +5,7 @@
   </div>
   <ul class="gallery-grid">
     @for (photo of photos; track photo.src) {
-      <li><img [src]="photo.src" [alt]="photo.alt" loading="lazy"></li>
+      <li><img [src]="photo.src" [alt]="photo.alt" loading="lazy" decoding="async" width="800" height="800"></li>
     }
   </ul>
 </section>

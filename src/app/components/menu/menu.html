@@ -9,7 +9,7 @@
         @if (item.tag) {
           <span class="tag">{{ item.tag }}</span>
         }
-        <img class="thumb" [src]="item.imgSrc" [alt]="item.imgAlt" loading="lazy">
+        <img class="thumb" [src]="item.imgSrc" [alt]="item.imgAlt" loading="lazy" decoding="async" width="800" height="400">
         <h3>{{ item.name }}</h3>
         <p>{{ item.description }}</p>
         <div class="price">{{ item.price }}</div>
