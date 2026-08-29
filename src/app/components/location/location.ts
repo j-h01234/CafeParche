@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { BUSINESS_INFO } from '../../shared/business-info';
 
 @Component({
   selector: 'app-location',
@@ -6,4 +7,7 @@ import { Component } from '@angular/core';
   templateUrl: './location.html',
   styleUrl: './location.css'
 })
-export class Location {}
+export class Location {
+  protected readonly address = BUSINESS_INFO.address;
+  protected readonly hours = BUSINESS_INFO.hours;
+}
