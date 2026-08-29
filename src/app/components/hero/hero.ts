@@ -16,6 +16,7 @@ interface CorkPhoto {
 })
 export class Hero {
   protected readonly whatsappLink = BUSINESS_INFO.whatsappLink;
+  protected readonly neighborhood = BUSINESS_INFO.neighborhood;
 
   protected readonly photos: CorkPhoto[] = [
     {

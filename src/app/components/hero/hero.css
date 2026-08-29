@@ -3,6 +3,16 @@
   max-width: 1080px; margin: 0 auto;
   display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
 }
+.location-badge {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pine);
+  background: rgba(44, 74, 59, 0.08);
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
 .hero-text .eyebrow {
   font-family: var(--font-accent); font-size: 26px; color: var(--brick);
   display: block; margin-bottom: 4px; transform: rotate(-2deg);
