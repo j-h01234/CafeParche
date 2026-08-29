@@ -51,6 +51,72 @@ nav {
   box-shadow: 1px 1px 0 var(--espresso);
 }
 
+.hamburger {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--espresso);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.hamburger.is-open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.hamburger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.is-open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(59, 42, 32, 0.35);
+  z-index: 39;
+}
+.menu-panel {
+  position: absolute;
+  top: 100%;
+  right: 24px;
+  z-index: 41;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  background: var(--paper);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 var(--espresso);
+}
+.menu-panel-link {
+  padding: 14px 20px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--pine);
+  border-bottom: 1px solid rgba(59, 42, 32, 0.08);
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.menu-panel-link:last-child {
+  border-bottom: none;
+}
+.menu-panel-link:hover {
+  color: var(--brick);
+  background: rgba(44, 74, 59, 0.08);
+}
+
 @media (max-width: 480px) {
   nav { padding: 14px 20px; }
   .logo { font-size: 18px; }
