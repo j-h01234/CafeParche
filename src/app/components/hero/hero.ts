@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { BUSINESS_INFO } from '../../shared/business-info';
 
 interface CorkPhoto {
   positionClass: string;
@@ -14,6 +15,8 @@ interface CorkPhoto {
   styleUrl: './hero.css'
 })
 export class Hero {
+  protected readonly whatsappLink = BUSINESS_INFO.whatsappLink;
+
   protected readonly photos: CorkPhoto[] = [
     {
       positionClass: 'p1',
