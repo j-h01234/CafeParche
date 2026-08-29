@@ -1,4 +1,5 @@
 import { Component, signal } from '@angular/core';
+import { BUSINESS_INFO } from '../../shared/business-info';
 
 @Component({
   selector: 'app-navbar',
@@ -7,6 +8,7 @@ import { Component, signal } from '@angular/core';
   styleUrl: './navbar.css'
 })
 export class Navbar {
+  protected readonly whatsappLink = BUSINESS_INFO.whatsappLink;
   protected readonly menuOpen = signal(false);
 
   protected toggleMenu(): void {
